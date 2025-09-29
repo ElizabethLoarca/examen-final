@@ -1,0 +1,22 @@
+.cuadro{
+    background-color: gainsboro;
+    width: 600px;
+    height: 600px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 75% 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+.div1{
+    display: grid;
+    padding: 5px;
+}
+.div2{
+    background-color: white;
+    width: 150px;
+    height: 75px;
+    padding: 10px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+
+}
